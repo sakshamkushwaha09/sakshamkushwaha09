@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi 👋, I'm Saksham Kushwaha
+### CS Student | Java & Python Developer
 
-<!--
-**sakshamkushwaha09/sakshamkushwaha09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 Currently learning: Core Java & DSA
+- 💻 Languages: Java, Python, HTML/CSS
+- 📍 From: Bhopal, India
+- 📫 Reach me: sakshamkushwaha99752@gmail.com
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+Java | Python | HTML | CSS | Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- Student Management System - Java
+- Jarvis Assistant - Python
+- Number Checker - Strong, Harshad, Armstrong
